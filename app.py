@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API = "http://127.0.0.1:8000"
+API = "https://recruitment-copilot-pzvz.onrender.com"
 st.title("Recruitment Copilot")
 
 for key in ["doc_id", "job_id"]:

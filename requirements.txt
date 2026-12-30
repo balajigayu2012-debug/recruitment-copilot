@@ -1,0 +1,12 @@
+crewai
+mcp>=2,<3
+psycopg2-binary
+pgvector
+python-dotenv
+streamlit
+fastapi
+uvicorn
+PyMuPDF
+requests
+python-multipart
+litellm
